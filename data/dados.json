@@ -3,7 +3,6 @@
  "config": {
   "modalidade": "Entrega Rápida",
   "plataformas": [
-   "99",
    "uber",
    "ifood"
   ]
@@ -466,7 +465,8 @@
   },
   "2026-12-01": {
    "ped": 2922,
-   "sla": 80.4
+   "sla": 80.4,
+   "sep": 23
   }
  }
 }
